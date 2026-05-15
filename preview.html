@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KodNest Premium Build System — Layout Shell</title>
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="kodnest-premium.css" />
+  </head>
+  <body>
+    <div class="knb-page">
+      <header class="knb-topbar" role="banner">
+        <span class="knb-topbar__project">Project name</span>
+        <span class="knb-topbar__progress" aria-live="polite">Step 1 / 5</span>
+        <div class="knb-topbar__status">
+          <span class="knb-badge knb-badge--active">In Progress</span>
+        </div>
+      </header>
+
+      <div class="knb-main">
+        <section class="knb-context" aria-labelledby="ctx-title">
+          <div class="knb-context__inner">
+            <h1 id="ctx-title" class="knb-context__title">Primary workspace layout</h1>
+            <p class="knb-context__sub">
+              Reference shell for the KodNest Premium Build System. Replace copy and components; keep structure and spacing.
+            </p>
+          </div>
+        </section>
+
+        <div class="knb-workspace">
+          <main class="knb-workspace__primary" aria-label="Primary workspace">
+            <div class="knb-stack">
+              <article class="knb-card">
+                <h2 class="knb-card__title">Card pattern</h2>
+                <p class="knb-card__body">
+                  Main interaction lives here. Cards use a single border, no shadow, and padding from the spacing scale only.
+                </p>
+              </article>
+
+              <div class="knb-field">
+                <label class="knb-field__label" for="demo-input">Input pattern</label>
+                <input
+                  id="demo-input"
+                  class="knb-input"
+                  type="text"
+                  placeholder="Clean border, clear focus ring"
+                  autocomplete="off"
+                />
+              </div>
+
+              <div class="knb-empty" role="status">
+                <h2 class="knb-empty__title">Nothing here yet</h2>
+                <p class="knb-empty__text">
+                  Empty states stay direct: say what is missing and name the next step. No decorative filler.
+                </p>
+                <button type="button" class="knb-btn knb-btn--primary">Start with a template</button>
+              </div>
+
+              <div class="knb-error" role="alert">
+                <h2 class="knb-error__title">We could not save your draft</h2>
+                <p class="knb-error__text">
+                  <strong>What happened:</strong> the request timed out before the server responded.
+                  <strong>What to do:</strong> check your connection, then try again. If it persists, send the error id to support.
+                </p>
+                <button type="button" class="knb-btn knb-btn--secondary">Retry save</button>
+              </div>
+            </div>
+          </main>
+
+          <aside class="knb-workspace__secondary" aria-label="Secondary panel">
+            <p class="knb-panel__label">This step</p>
+            <p class="knb-panel__copy">
+              Short explanation only. The panel stays calm: one border weight, one radius, no loud highlights.
+            </p>
+            <label class="knb-panel__label" for="prompt-box">Prompt</label>
+            <textarea id="prompt-box" class="knb-prompt" readonly>
+Implement the KodNest Premium Build System shell: top bar, context header, 70/30 workspace, proof footer. Use tokens only.</textarea>
+            <div class="knb-panel__actions">
+              <button type="button" class="knb-btn knb-btn--secondary">Copy</button>
+              <button type="button" class="knb-btn knb-btn--primary">Build in Lovable</button>
+              <button type="button" class="knb-btn knb-btn--quiet">It Worked</button>
+              <button type="button" class="knb-btn knb-btn--quiet">Error</button>
+              <button type="button" class="knb-btn knb-btn--quiet">Add Screenshot</button>
+            </div>
+            <p class="knb-muted" style="margin-top: var(--space-md)">
+              Success and warning use reserved semantic colors only for status, never for decoration.
+            </p>
+            <p class="knb-muted">
+              <span class="knb-badge knb-badge--success" style="margin-right: var(--space-xs)">Passed</span>
+              <span class="knb-badge">Needs review</span>
+            </p>
+          </aside>
+        </div>
+      </div>
+
+      <footer class="knb-proof" role="contentinfo">
+        <div class="knb-proof__inner">
+          <h2 class="knb-proof__title">Proof checklist</h2>
+          <ul class="knb-proof__list">
+            <li class="knb-proof__item">
+              <div class="knb-proof__row">
+                <input id="proof-ui" class="knb-proof__checkbox" type="checkbox" />
+                <label for="proof-ui" class="knb-proof__label">UI Built</label>
+              </div>
+              <textarea class="knb-proof__note" placeholder="Link or note that proves this item"></textarea>
+              <span class="knb-proof__hint">Required before marking complete.</span>
+            </li>
+            <li class="knb-proof__item">
+              <div class="knb-proof__row">
+                <input id="proof-logic" class="knb-proof__checkbox" type="checkbox" />
+                <label for="proof-logic" class="knb-proof__label">Logic Working</label>
+              </div>
+              <textarea class="knb-proof__note" placeholder="Link or note that proves this item"></textarea>
+              <span class="knb-proof__hint">Required before marking complete.</span>
+            </li>
+            <li class="knb-proof__item">
+              <div class="knb-proof__row">
+                <input id="proof-test" class="knb-proof__checkbox" type="checkbox" />
+                <label for="proof-test" class="knb-proof__label">Test Passed</label>
+              </div>
+              <textarea class="knb-proof__note" placeholder="Link or note that proves this item"></textarea>
+              <span class="knb-proof__hint">Required before marking complete.</span>
+            </li>
+            <li class="knb-proof__item">
+              <div class="knb-proof__row">
+                <input id="proof-deploy" class="knb-proof__checkbox" type="checkbox" />
+                <label for="proof-deploy" class="knb-proof__label">Deployed</label>
+              </div>
+              <textarea class="knb-proof__note" placeholder="Link or note that proves this item"></textarea>
+              <span class="knb-proof__hint">Required before marking complete.</span>
+            </li>
+          </ul>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
